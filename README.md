@@ -1,5 +1,7 @@
 # bb-sync
 
+**简体中文** · [English](README.en.md)
+
 香港中文大学（深圳）学生用的命令行工具。运行一次 `bb-sync run`，把 Blackboard 课件、作业附件和实验资料按课程下载到电脑，公告存为每门课的 `announcements.md`，所有课程的截止时间汇总到一份可勾选的 `due.md`。
 
 也可以查成绩与提交回执、上传作业、经学校 VPN 查询 SIS 课程及管理购物车，或预览和提交 OCTE 评教。仅适配港中深的 Blackboard、SIS 和 OCTE。
@@ -10,6 +12,9 @@
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS-lightgrey)](#安装)
 [![本 fork 原创部分采用 MIT-NC](https://img.shields.io/badge/fork-MIT--NC-orange)](LICENSE)
 [![上游采用 MIT](https://img.shields.io/badge/upstream-MIT-green)](LICENSE)
+
+> [!NOTE]
+> 本项目绝大部分代码均由 GPT 生成，因此风格上可能偏“防御性”，部分实现会显得有些冗余或臃肿。如果你有定制需求，欢迎直接 `clone` 到本地，继续交给 GPT 进行重构或二次开发。
 
 [安装](#安装) · [首次同步](#首次使用) · [常用命令](#常用命令) · [待办清单](docs/due.md) · [作业、选课和评教](docs/usage.md) · [配置](docs/config.md) · [脚本](docs/scripting.md) · [故障排查](#遇到问题)
 
