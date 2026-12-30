@@ -8,7 +8,8 @@
 [![Release](https://img.shields.io/github/v/release/asdukw/cuhk-shenzhen-blackboard-sync)](https://github.com/asdukw/cuhk-shenzhen-blackboard-sync/releases)
 [![Python](https://img.shields.io/badge/python-3.11%2B-blue)](pyproject.toml)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS-lightgrey)](#安装)
-[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![本 fork 原创部分采用 MIT-NC](https://img.shields.io/badge/fork-MIT--NC-orange)](LICENSE)
+[![上游采用 MIT](https://img.shields.io/badge/upstream-MIT-green)](LICENSE)
 
 [安装](#安装) · [首次同步](#首次使用) · [常用命令](#常用命令) · [待办清单](docs/due.md) · [作业、选课和评教](docs/usage.md) · [配置](docs/config.md) · [脚本](docs/scripting.md) · [故障排查](#遇到问题)
 
@@ -163,6 +164,9 @@ courses/
 
 工具使用独立的浏览器目录，通过学校账号访问 `bb.cuhk.edu.cn`、`vpn.cuhk.edu.cn`、`sis.cuhk.edu.cn` 和 `octe.cuhk.edu.cn`。请按学校规定使用，课程资料仅供个人学习。普通命令成功后可能访问 GitHub Releases 检查新版本，结果默认缓存 24 小时。设置 `BB_SYNC_NO_UPDATE_CHECK=1` 可关闭此检查。
 
-## License
+## 许可证
 
-[MIT](LICENSE)
+- **本 fork 的原创部分**采用[自定义 MIT-NC 许可证](LICENSE)。允许非商业使用、修改和再分发。商业使用须事先另行取得著作权人的许可。
+- **[上游项目](https://github.com/asdukw/cuhk-shenzhen-blackboard-sync)的原有内容**继续适用 [MIT 许可证](LICENSE)，包括拆分或移动到其他文件中的上游代码。此前已经取得的许可仍然有效。
+
+两种许可分别适用于相应部分。可对照[上游基线 v2.8.3 与本分支的差异](https://github.com/lflg04/cuhk-shenzhen-blackboard-sync/compare/60726c029f2b968d460a3805d6526558c5d152cc...main)查看改动。
